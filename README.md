@@ -27,5 +27,4 @@ All testing in this repository was done in my own isolated lab environment. No r
 
 ## Contact
 
-menukahansira@gmail.com · [LinkedIn]
-(https://www.linkedin.com/in/menuka-hansira-355550347)
+menukahansira@gmail.com · [LinkedIn](https://www.linkedin.com/in/menuka-hansira-355550347)
